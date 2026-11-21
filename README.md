@@ -1,6 +1,6 @@
 # SynthiaBio: Autonomous De Novo Peptide Designer & 3D Molecular Studio
 
-[![STEM2Connect Hackathon](https://img.shields.io/badge/Hackathon-STEM2Connect%202026-00F0FF?style=for-the-badge&logo=devpost)](https://stem2connect-online-hackathon.devpost.com/)
+[![STEM2Connect Hackathon](https://img.shields.io/badge/Hackathon-STEM2Connect%202026-00F0FF?style=for-the-badge&logo=devpost)](https://devpost.com/software/synthiabio)
 [![Next.js 16](https://img.shields.io/badge/Frontend-Next.js%2016-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![Express](https://img.shields.io/badge/Backend-Express%20TS-000000?style=for-the-badge&logo=express)](https://expressjs.com/)
 [![Gemini Flash-Lite](https://img.shields.io/badge/AI%20Core-Gemini%203.5%20Flash--Lite-4285F4?style=for-the-badge&logo=google)](https://ai.google.dev/)
@@ -8,9 +8,9 @@
 [![License MIT](https://img.shields.io/badge/License-MIT-amber?style=for-the-badge)](LICENSE)
 
 **STEM2Connect AI Hackathon 2026 Submission**  
-- **Primary Track:** Healthcare / Scientific Research  
+- **Primary Track:** Healthcare (Scientific Research)  
 - **Live Demo / Web App:** [synthia-bio.vercel.app](https://synthia-bio.vercel.app/)  
-- **Submission Platform:** [Devpost Submission](https://stem2connect-online-hackathon.devpost.com/)  
+- **Devpost Project:** [SynthiaBio on Devpost](https://devpost.com/software/synthiabio)  
 - **Demo Video:** [YouTube Link](https://youtu.be/dTcmVQYO10o)  
 - **Documentation:** [Handoff Notes](./docs/PAS_HANDOFF_NOTES.md) | [API Contract](./docs/API_CONTRACT.md) | [Full Blueprint](./docs/synthia-bio-master-blueprint.md)  
 
